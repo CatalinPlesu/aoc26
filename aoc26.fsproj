@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+  </PropertyGroup>
+
+  <!-- F# projects don't glob *.fs by default; glob here so each new day file
+       is picked up by the compiler and fsautocomplete automatically. -->
+  <ItemGroup>
+    <Compile Include="*.fs" />
+  </ItemGroup>
+
+</Project>
